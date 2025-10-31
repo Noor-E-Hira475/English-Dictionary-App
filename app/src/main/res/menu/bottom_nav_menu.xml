@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+<!--    dictionary-->
+    <item
+        android:id="@+id/nav_dictionary"
+        android:title="@string/dictionary"
+        android:icon="@drawable/ic_dictionary" />
+
+    <!--    home-->
+    <item
+        android:id="@+id/nav_home"
+        android:title="@string/home"
+        android:icon="@drawable/ic_home"/>
+
+<!--    translator-->
+    <item
+        android:id="@+id/nav_translator"
+        android:title="@string/translator"
+        android:icon="@drawable/ic_translator" />
+
+</menu>

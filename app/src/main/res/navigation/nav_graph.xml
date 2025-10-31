@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/homeFragment">
+
+<!--    Dictionary Fragment-->
+    <fragment
+        android:id="@+id/dictionaryFragment"
+        android:name="com.example.dictionaryapp2.fragments.DictionaryFragment"
+        android:label="@string/dictionary"
+        tools:layout="@layout/fragment_dictionary"/>
+
+    <!--    Home fragment-->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.dictionaryapp2.fragments.HomeFragment"
+        android:label="@string/home"
+        tools:layout="@layout/fragment_home"/>
+
+<!--    Translator Fragment-->
+    <fragment
+        android:id="@+id/translatorFragment"
+        android:name="com.example.dictionaryapp2.fragments.DictionaryFragment"
+        android:label="@string/translator"
+        tools:layout="@layout/fragment_translator"/>
+
+<!--    favorite fragment-->
+    <item
+        android:id="@+id/favoriteFragment"
+        android:title="@string/dictionary"
+        android:icon="@drawable/ic_favorite" />
+
+<!--    recent-->
+    <item
+        android:id="@+id/recentFragment"
+        android:title="@string/translator"
+        android:icon="@drawable/ic_recent" />
+</navigation>

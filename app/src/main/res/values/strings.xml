@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Dictionary App 2</string>
+    <string name="toolbar_title">English Dictionary</string>
+    <string name="home">Home</string>
+    <string name="dictionary">Dictionary</string>
+    <string name="translator">Translator</string>
+    <string name="favorites">Favorites</string>
+    <string name="recent">Recent</string>
+    <string name="drawer_title">English Dictionary</string>
+    <string name="search_word"> Search Word Here...</string>
+    <string name="online_dictionary">Online Dictionary</string>
+
+
+    </resources>

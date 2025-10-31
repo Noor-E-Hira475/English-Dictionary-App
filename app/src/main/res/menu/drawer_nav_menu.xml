@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!--    favorite-->
+    <item
+        android:id="@+id/nav_favorite"
+        android:title="@string/favorite"
+        android:icon="@drawable/ic_favorite" />
+
+<!--    recent-->
+    <item
+        android:id="@+id/nav_recent"
+        android:title="@string/recent"
+        android:icon="@drawable/ic_recent" />
+</menu>
